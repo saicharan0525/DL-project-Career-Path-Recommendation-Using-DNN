@@ -1,0 +1,11 @@
+cgpa,education,branch,interest,python,javascript,react,tensorflow,sql,aws,docker,java,cpp,figma,career
+3.9,Pursuing,CSE,AI,1,0,0,1,1,0,0,0,0,0,ML Engineer
+3.8,Graduated,CSE,AI,1,0,0,1,1,1,1,0,0,0,ML Engineer
+3.7,Pursuing,IT,Data Science,1,0,0,0,1,0,0,0,0,0,Data Scientist
+3.6,Graduated,IT,Data Science,1,0,0,0,1,0,0,0,0,0,Data Scientist
+3.5,Graduated,CSE,Web Development,0,1,1,0,1,0,0,0,0,0,Web Developer
+3.4,Pursuing,CSE,Web Development,0,1,1,0,1,0,0,0,0,0,Web Developer
+3.8,Graduated,CSE,Cyber Security,1,0,0,0,0,1,1,0,0,0,Cyber Security
+3.7,Looking for Job,IT,Cyber Security,1,0,0,0,0,1,1,0,0,0,Cyber Security
+3.5,Graduated,ECE,Core,0,0,0,0,0,0,0,0,1,0,Software Developer
+3.4,Pursuing,MECH,Core,0,0,0,0,0,0,0,0,1,0,Software Developer
